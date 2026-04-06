@@ -1,2 +1,4 @@
-# The-Brock-and-Hommes-1998-
-The Brock and Hommes (1998) model is a well-known agent-based model in the field of economics, particularly in the study of financial markets and asset pricing. It aims to capture the dynamics of asset prices by modeling the behavior of heterogeneous agents who have different trading strategies and learning mechanisms.
+Agent-Based Computational Analysis of Market Dynamics within the Brock-Hommes Framework: A Study of Heterogeneous Agent Behavior and Systemic Interactions
+
+ 
+Financial markets are intricate mechanisms that are motivated by the interactions between heterogeneous agents who have different beliefs, strategies and adaptive behaviors. Such dynamics can be studied in terms of Brock and Hommes (1998) model that offers a basis of the simulation of the impact of agent heterogeneity on the asset prices and the market stability. This paper builds up on the initial model, examining the interactions between agent behaviour: fundamental analysis, trend-following, and adaptive learning, and system behaviour: in the context of different parameter settings. This work will help to reveal the relationship between market volatility, profitability, and equilibrium by concentrating on the strength of the parameter of choice beta and the impact of interest rates (R)..
